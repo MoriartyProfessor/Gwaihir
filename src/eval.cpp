@@ -160,7 +160,7 @@ namespace Evaluation
         {
             Square sq = pop_LSB(piece_bitboard);
             mg_sum += PS_TABLES[piece_type][MIDDLEGAME][relative_square(sq, color)];
-            mg_sum += PS_TABLES[piece_type][ENDGAME][relative_square(sq, color)];
+            eg_sum += PS_TABLES[piece_type][ENDGAME][relative_square(sq, color)];
         }
         return {mg_sum, eg_sum};
     }
